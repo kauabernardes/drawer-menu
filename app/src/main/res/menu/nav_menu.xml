@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view"
+    >
+    <group
+
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_premios"
+            android:title="Prêmios"
+            android:icon="@drawable/ic_premios"
+            />
+
+        <item
+            android:id="@+id/nav_achadinhos"
+            android:title="Achadinhos"
+            android:icon="@drawable/ic_achadinhos"
+            />
+
+        <item
+            android:id="@+id/nav_cupons"
+            android:title="Cupons"
+            android:icon="@drawable/ic_cupons"
+            />
+
+        <item
+            android:id="@+id/nav_moda"
+            android:title="Moda"
+            android:icon="@drawable/ic_moda"
+            />
+
+        <item
+            android:id="@+id/nav_tecnologia"
+            android:title="Tecnologia"
+            android:icon="@drawable/ic_tecnologia"
+            />
+
+        <item
+            android:id="@+id/nav_mercado"
+            android:title="Mercado"
+            android:icon="@drawable/ic_mercado"
+            />
+
+
+
+    </group>
+
+</menu>
